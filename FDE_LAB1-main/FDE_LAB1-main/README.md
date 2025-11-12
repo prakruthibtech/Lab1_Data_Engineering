@@ -2,8 +2,8 @@
 
 Student Details
 
-* Name: Maanya Praveen
-* USN: 1RVU23CSE244
+* Name: Prakruthi S
+* USN: 1RVU23CSE341
 * Course: Fundamentals of Data Engineering
 
 
@@ -106,4 +106,5 @@ Participants simulate the responsibilities of Data Engineers, Data Scientists, a
 
 
 4\.Document roles, responsibilities, and dependencies among the three roles.
+
 
